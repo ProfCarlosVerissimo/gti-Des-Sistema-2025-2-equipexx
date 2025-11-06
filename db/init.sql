@@ -1,5 +1,5 @@
 CREATE DATABASE IF NOT EXISTS loja;
-
+//este é um comentario
 USE loja;
 
 CREATE TABLE IF NOT EXISTS Produto (
